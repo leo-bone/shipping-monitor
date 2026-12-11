@@ -1,6 +1,6 @@
 {
   "version": "7.0",
-  "data_date": "2026-12-11",
+  "data_date": "2026-12-12",
   "waterways": [
     {
       "id": "ormuz",
@@ -240,122 +240,122 @@
   "weather": {
     "ormuz": {
       "temperature": "23°C",
-      "feels_like": "20°C",
-      "wind": "38 km/h 西南",
+      "feels_like": "21°C",
+      "wind": "20 km/h 西",
       "wave": "N/A",
       "visibility": "10 km",
       "condition": "多云",
       "condition_icon": "⛅",
-      "humidity": "60%",
-      "updated": "2026-12-10T17:59:26.697249Z",
+      "humidity": "48%",
+      "updated": "2026-12-11T19:22:27.294037Z",
       "data_source": "Open-Meteo API"
     },
     "malacca": {
       "temperature": "24°C",
-      "feels_like": "30°C",
-      "wind": "5 km/h 西",
+      "feels_like": "29°C",
+      "wind": "4 km/h 东",
       "wave": "N/A",
       "visibility": "10 km",
-      "condition": "小雨",
-      "condition_icon": "🌧️",
-      "humidity": "99%",
-      "updated": "2026-12-10T17:59:28.658056Z",
+      "condition": "阵雨",
+      "condition_icon": "🌦️",
+      "humidity": "98%",
+      "updated": "2026-12-11T19:22:27.381572Z",
       "data_source": "Open-Meteo API"
     },
     "suez": {
-      "temperature": "13°C",
+      "temperature": "12°C",
       "feels_like": "11°C",
-      "wind": "4 km/h 东南",
-      "wave": "N/A",
-      "visibility": "10 km",
-      "condition": "多云",
-      "condition_icon": "⛅",
-      "humidity": "52%",
-      "updated": "2026-12-10T17:59:28.759679Z",
-      "data_source": "Open-Meteo API"
-    },
-    "panama": {
-      "temperature": "30°C",
-      "feels_like": "36°C",
-      "wind": "11 km/h 西北",
-      "wave": "N/A",
-      "visibility": "10 km",
-      "condition": "小雨",
-      "condition_icon": "🌧️",
-      "humidity": "70%",
-      "updated": "2026-12-10T17:59:28.842713Z",
-      "data_source": "Open-Meteo API"
-    },
-    "mandeb": {
-      "temperature": "27°C",
-      "feels_like": "32°C",
-      "wind": "9 km/h 北",
+      "wind": "4 km/h 东",
       "wave": "N/A",
       "visibility": "10 km",
       "condition": "阴天",
       "condition_icon": "☁️",
-      "humidity": "78%",
-      "updated": "2026-12-10T17:59:28.933776Z",
+      "humidity": "63%",
+      "updated": "2026-12-11T19:22:27.468447Z",
+      "data_source": "Open-Meteo API"
+    },
+    "panama": {
+      "temperature": "30°C",
+      "feels_like": "34°C",
+      "wind": "12 km/h 西北",
+      "wave": "N/A",
+      "visibility": "10 km",
+      "condition": "中雨",
+      "condition_icon": "🌧️",
+      "humidity": "70%",
+      "updated": "2026-12-11T19:22:27.571922Z",
+      "data_source": "Open-Meteo API"
+    },
+    "mandeb": {
+      "temperature": "26°C",
+      "feels_like": "27°C",
+      "wind": "22 km/h 东南",
+      "wave": "N/A",
+      "visibility": "10 km",
+      "condition": "晴朗",
+      "condition_icon": "☀️",
+      "humidity": "79%",
+      "updated": "2026-12-11T19:22:27.671666Z",
       "data_source": "Open-Meteo API"
     },
     "cape": {
-      "temperature": "18°C",
+      "temperature": "19°C",
       "feels_like": "17°C",
-      "wind": "23 km/h 西北",
-      "wave": "N/A",
-      "visibility": "10 km",
-      "condition": "雾",
-      "condition_icon": "🌫️",
-      "humidity": "94%",
-      "updated": "2026-12-10T17:59:29.024225Z",
-      "data_source": "Open-Meteo API"
-    },
-    "turkish": {
-      "temperature": "7°C",
-      "feels_like": "4°C",
-      "wind": "11 km/h 南",
+      "wind": "27 km/h 西北",
       "wave": "N/A",
       "visibility": "10 km",
       "condition": "小雨",
       "condition_icon": "🌧️",
-      "humidity": "93%",
-      "updated": "2026-12-10T17:59:29.117148Z",
+      "humidity": "88%",
+      "updated": "2026-12-11T19:22:27.757542Z",
+      "data_source": "Open-Meteo API"
+    },
+    "turkish": {
+      "temperature": "8°C",
+      "feels_like": "6°C",
+      "wind": "8 km/h 南",
+      "wave": "N/A",
+      "visibility": "10 km",
+      "condition": "阴天",
+      "condition_icon": "☁️",
+      "humidity": "85%",
+      "updated": "2026-12-11T19:22:27.880131Z",
       "data_source": "Open-Meteo API"
     },
     "denmark": {
-      "temperature": "-6°C",
-      "feels_like": "-10°C",
-      "wind": "9 km/h 东南",
+      "temperature": "0°C",
+      "feels_like": "-3°C",
+      "wind": "9 km/h 东北",
       "wave": "N/A",
       "visibility": "10 km",
       "condition": "小雪",
       "condition_icon": "🌨️",
-      "humidity": "94%",
-      "updated": "2026-12-10T17:59:29.200575Z",
+      "humidity": "99%",
+      "updated": "2026-12-11T19:22:27.959784Z",
       "data_source": "Open-Meteo API"
     },
     "gibraltar": {
-      "temperature": "11°C",
+      "temperature": "12°C",
       "feels_like": "10°C",
-      "wind": "2 km/h 东北",
+      "wind": "13 km/h 西",
       "wave": "N/A",
       "visibility": "10 km",
       "condition": "晴间多云",
       "condition_icon": "🌤️",
-      "humidity": "88%",
-      "updated": "2026-12-10T17:59:29.281233Z",
+      "humidity": "82%",
+      "updated": "2026-12-11T19:22:28.045006Z",
       "data_source": "Open-Meteo API"
     },
     "lombok": {
       "temperature": "28°C",
-      "feels_like": "33°C",
-      "wind": "7 km/h 南",
+      "feels_like": "34°C",
+      "wind": "3 km/h 西南",
       "wave": "N/A",
       "visibility": "10 km",
-      "condition": "小雨",
-      "condition_icon": "🌧️",
+      "condition": "阴天",
+      "condition_icon": "☁️",
       "humidity": "79%",
-      "updated": "2026-12-10T17:59:29.423339Z",
+      "updated": "2026-12-11T19:22:28.125909Z",
       "data_source": "Open-Meteo API"
     }
   },
@@ -391,8 +391,8 @@
       "live_vessels_today": null,
       "days_closed": 198,
       "data_source": "新华社/路透 2026-09-14 + straits.live 2026-09-15 + UKMTO + Maritime News 2026-09-13",
-      "last_incident": "2026-12-11",
-      "updated": "2026-12-11T01:59:26.601840+08:00"
+      "last_incident": "2026-12-12",
+      "updated": "2026-12-12T03:22:27.206189+08:00"
     },
     "malacca": {
       "risk_level": "中",
@@ -408,8 +408,8 @@
         }
       ],
       "status_icon": "⚠️",
-      "last_incident": "2026-12-11",
-      "updated": "2026-12-11T01:59:26.601840+08:00"
+      "last_incident": "2026-12-12",
+      "updated": "2026-12-12T03:22:27.206189+08:00"
     },
     "suez": {
       "risk_level": "中",
@@ -425,13 +425,13 @@
         }
       ],
       "status_icon": "⚠️",
-      "last_incident": "2026-12-11",
-      "updated": "2026-12-11T01:59:26.601840+08:00",
+      "last_incident": "2026-12-12",
+      "updated": "2026-12-12T03:22:27.206189+08:00",
       "data_source": "Zencargo 2026-09-08 + BIMCO + S&P Global + SCA"
     },
     "panama": {
       "risk_level": "中",
-      "risk_score": 62,
+      "risk_score": 40,
       "status": "适度关注",
       "alerts": [
         {
@@ -443,8 +443,8 @@
         }
       ],
       "status_icon": "⚠️",
-      "last_incident": "2026-12-11",
-      "updated": "2026-12-11T01:59:26.601840+08:00",
+      "last_incident": "2026-12-12",
+      "updated": "2026-12-12T03:22:27.206189+08:00",
       "data_source": "Windward 2026-09 + Zencargo 2026-09-08 + ACP"
     },
     "mandeb": {
@@ -461,8 +461,8 @@
         }
       ],
       "status_icon": "⚠️",
-      "last_incident": "2026-12-11",
-      "updated": "2026-12-11T01:59:26.601840+08:00",
+      "last_incident": "2026-12-12",
+      "updated": "2026-12-12T03:22:27.206189+08:00",
       "data_source": "straits.live 2026-09-15 + global-energy-flow 2026-09 + UKMTO"
     },
     "cape": {
@@ -471,12 +471,12 @@
       "status": "正常通航",
       "alerts": [],
       "status_icon": "✅",
-      "last_incident": "2026-12-11",
-      "updated": "2026-12-11T01:59:26.601840+08:00"
+      "last_incident": "2026-12-12",
+      "updated": "2026-12-12T03:22:27.206189+08:00"
     },
     "turkish": {
       "risk_level": "中",
-      "risk_score": 40,
+      "risk_score": 50,
       "status": "适度关注",
       "alerts": [
         {
@@ -488,17 +488,17 @@
         }
       ],
       "status_icon": "⚠️",
-      "last_incident": "2026-12-11",
-      "updated": "2026-12-11T01:59:26.601840+08:00"
+      "last_incident": "2026-12-12",
+      "updated": "2026-12-12T03:22:27.206189+08:00"
     },
     "denmark": {
-      "risk_level": "低",
-      "risk_score": 30,
-      "status": "正常通航",
+      "risk_level": "中",
+      "risk_score": 35,
+      "status": "适度关注",
       "alerts": [],
-      "status_icon": "✅",
-      "last_incident": "2026-12-11",
-      "updated": "2026-12-11T01:59:26.601840+08:00"
+      "status_icon": "⚠️",
+      "last_incident": "2026-12-12",
+      "updated": "2026-12-12T03:22:27.206189+08:00"
     },
     "gibraltar": {
       "risk_level": "低",
@@ -506,8 +506,8 @@
       "status": "正常通航",
       "alerts": [],
       "status_icon": "✅",
-      "last_incident": "2026-12-11",
-      "updated": "2026-12-11T01:59:26.601840+08:00"
+      "last_incident": "2026-12-12",
+      "updated": "2026-12-12T03:22:27.206189+08:00"
     },
     "lombok": {
       "risk_level": "低",
@@ -515,8 +515,8 @@
       "status": "正常通航",
       "alerts": [],
       "status_icon": "✅",
-      "last_incident": "2026-12-11",
-      "updated": "2026-12-11T01:59:26.601840+08:00"
+      "last_incident": "2026-12-12",
+      "updated": "2026-12-12T03:22:27.206189+08:00"
     }
   },
   "traffic": {
@@ -524,13 +524,13 @@
       "status": "实际关闭（通行量极低）",
       "wait_hours": "不适用（多数船舶绕行或锚泊待命）",
       "daily_transit": "约18-22艘大型油轮",
-      "queue_status": "高度戒备",
+      "queue_status": "高度紧张",
       "queue_icon": "🔴",
       "congestion_level": "高",
       "risk_score": 98,
-      "notes": "地区局势持续紧张，警惕无人机及水雷威胁。",
+      "notes": "地区地缘政治摩擦加剧，油轮护航行动持续进行中。",
       "alternative": "好望角绕行（+10-14 天）；沙特东西向管道（9/11 起停输）；阿联酋富查伊拉路线（本轮周期内亦曾遭袭）",
-      "updated": "2026-12-10T17:59:39.136594Z",
+      "updated": "2026-12-11T19:22:37.692954Z",
       "data_source": "Gemini AI 分析",
       "avg_wait_time": "2-6小时",
       "waiting_ships": 0
@@ -539,13 +539,13 @@
       "status": "繁忙通行",
       "wait_hours": "1-3",
       "daily_transit": "约190艘",
-      "queue_status": "正常运行",
+      "queue_status": "正常但拥挤",
       "queue_icon": "🟡",
       "congestion_level": "中",
       "risk_score": 45,
-      "notes": "传统海盗活动区域，需防范小规模登船抢劫。",
+      "notes": "海盗活动在夜间有所抬头，需警惕小规模登船抢劫。",
       "alternative": "",
-      "updated": "2026-12-10T17:59:39.136606Z",
+      "updated": "2026-12-11T19:22:37.692967Z",
       "data_source": "Gemini AI 分析",
       "avg_wait_time": "1-2小时",
       "waiting_ships": 0
@@ -554,13 +554,13 @@
       "status": "复苏中（仍显著低于危机前）",
       "wait_hours": "不定（逐步恢复中）",
       "daily_transit": "约35-50艘",
-      "queue_status": "受限运行",
+      "queue_status": "运行中",
       "queue_icon": "🟡",
       "congestion_level": "中",
       "risk_score": 62,
-      "notes": "运河通行费上调，安保护航成本显著增加。",
+      "notes": "运河费率调整，南向船队受红海风险评估影响较大。",
       "alternative": "好望角绕行（亚欧航线 +10-14 天）",
-      "updated": "2026-12-10T17:59:39.136613Z",
+      "updated": "2026-12-11T19:22:37.692973Z",
       "data_source": "Gemini AI 分析",
       "avg_wait_time": "2-4小时",
       "waiting_ships": 0
@@ -569,13 +569,13 @@
       "status": "限流（9/15 起 32 艘/日）",
       "wait_hours": "无预订船只等待时间延长（预订是唯一能保证过闸日期的方式）",
       "daily_transit": "约36艘",
-      "queue_status": "季节性受阻",
+      "queue_status": "受限通行",
       "queue_icon": "🟡",
       "congestion_level": "低",
       "risk_score": 55,
-      "notes": "极端气候导致水位偏低，大型船舶需减载通行。",
+      "notes": "虽然水库水位回升，但新一轮气候波动导致预约收紧。",
       "alternative": "好望角；美西港口 + 陆运；苏伊士（受红海风险制约）",
-      "updated": "2026-12-10T17:59:39.136618Z",
+      "updated": "2026-12-11T19:22:37.692978Z",
       "data_source": "Gemini AI 分析",
       "avg_wait_time": "1-2小时",
       "waiting_ships": 0
@@ -588,9 +588,9 @@
       "queue_icon": "🔴",
       "congestion_level": "高",
       "risk_score": 95,
-      "notes": "区域武装冲突频发，非必要不建议通过该水域。",
+      "notes": "非对称武器袭击威胁依然严重，多数商船选择绕行。",
       "alternative": "所有船只绕行好望角",
-      "updated": "2026-12-10T17:59:39.136621Z",
+      "updated": "2026-12-11T19:22:37.692983Z",
       "data_source": "Gemini AI 分析",
       "avg_wait_time": "不确定小时",
       "waiting_ships": 0
@@ -603,9 +603,9 @@
       "queue_icon": "🟢",
       "congestion_level": "低",
       "risk_score": 40,
-      "notes": "绕行船舶激增，南非主要港口燃油补给需排队。",
+      "notes": "南非主要港口补给压力巨大，等待时间延长。",
       "alternative": "",
-      "updated": "2026-12-10T17:59:39.136625Z",
+      "updated": "2026-12-11T19:22:37.692988Z",
       "data_source": "Gemini AI 分析",
       "avg_wait_time": "1小时",
       "waiting_ships": 0
@@ -614,13 +614,13 @@
       "status": "正常通航",
       "wait_hours": "2-4",
       "daily_transit": "约130艘",
-      "queue_status": "正常运行",
+      "queue_status": "受控通行",
       "queue_icon": "🟡",
       "congestion_level": "低",
       "risk_score": 28,
-      "notes": "黑海局势影响，俄乌相关货船面临额外审查。",
+      "notes": "黑海局势导致保险成本上升，过境检查程序严格。",
       "alternative": "",
-      "updated": "2026-12-10T17:59:39.136630Z",
+      "updated": "2026-12-11T19:22:37.692993Z",
       "data_source": "Gemini AI 分析",
       "avg_wait_time": "2-4小时",
       "waiting_ships": 0
@@ -629,13 +629,13 @@
       "status": "正常通行",
       "wait_hours": "1",
       "daily_transit": "约15艘",
-      "queue_status": "正常运行",
-      "queue_icon": "🟢",
+      "queue_status": "正常",
+      "queue_icon": "🟡",
       "congestion_level": "低",
       "risk_score": 12,
-      "notes": "波罗的海军事活动增加，注意避让演习区域。",
+      "notes": "波罗的海军事活动频繁，航道附近有演习禁航区。",
       "alternative": "",
-      "updated": "2026-12-10T17:59:39.136633Z",
+      "updated": "2026-12-11T19:22:37.692998Z",
       "data_source": "Gemini AI 分析",
       "avg_wait_time": "1小时",
       "waiting_ships": 0
@@ -644,13 +644,13 @@
       "status": "繁忙",
       "wait_hours": "1-2",
       "daily_transit": "约290艘",
-      "queue_status": "正常运行",
+      "queue_status": "畅通",
       "queue_icon": "🟢",
       "congestion_level": "低",
       "risk_score": 18,
-      "notes": "地中海门户，主要受冬季强风和洋流影响。",
+      "notes": "航道运行平稳，主要受冬季大风天气短期干扰。",
       "alternative": "",
-      "updated": "2026-12-10T17:59:39.136637Z",
+      "updated": "2026-12-11T19:22:37.693002Z",
       "data_source": "Gemini AI 分析",
       "avg_wait_time": "1-2小时",
       "waiting_ships": 0
@@ -659,13 +659,13 @@
       "status": "正常通行（伊朗原油新通道）",
       "wait_hours": "1",
       "daily_transit": "约22艘",
-      "queue_status": "正常运行",
+      "queue_status": "正常",
       "queue_icon": "🟢",
       "congestion_level": "低",
       "risk_score": 22,
-      "notes": "作为马六甲海峡的替代航线，深水优势凸显。",
+      "notes": "作为马六甲海峡的深水替代方案，重要性日益凸显。",
       "alternative": "",
-      "updated": "2026-12-10T17:59:39.136640Z",
+      "updated": "2026-12-11T19:22:37.693006Z",
       "data_source": "Gemini AI 分析",
       "avg_wait_time": "1小时",
       "waiting_ships": 0
@@ -673,70 +673,70 @@
   },
   "geopolitics": {
     "ormuz": {
-      "status": "高度戒备",
-      "detail": "建议增加随船安保，保持24小时雷达监控。",
-      "last_review": "2026-12-11",
+      "status": "高度紧张",
+      "detail": "建议所有过境船只维持最高级别警戒并向海军联络。",
+      "last_review": "2026-12-12",
       "advisory_level": "高"
     },
     "malacca": {
-      "status": "正常运行",
-      "detail": "夜间航行加强甲板巡逻，严格执行防海盗规程。",
-      "last_review": "2026-12-11",
+      "status": "正常但拥挤",
+      "detail": "加强夜间值班，确保防海盗设备处于激活状态。",
+      "last_review": "2026-12-12",
       "advisory_level": "中"
     },
     "suez": {
-      "status": "受限运行",
-      "detail": "提前预约过境席位，关注护航编队时间表。",
-      "last_review": "2026-12-11",
+      "status": "运行中",
+      "detail": "实时跟踪红海安全通告，评估过境必要性。",
+      "last_review": "2026-12-12",
       "advisory_level": "中"
     },
     "panama": {
-      "status": "季节性受阻",
-      "detail": "密切关注巴拿马运河管理局最新的吃水限制通告。",
-      "last_review": "2026-12-11",
+      "status": "受限通行",
+      "detail": "提前至少30天预约船位，严格核对吃水深度。",
+      "last_review": "2026-12-12",
       "advisory_level": "中"
     },
     "mandeb": {
       "status": "极高风险",
-      "detail": "强烈建议绕行好望角，或申请多国联合舰队护航。",
-      "last_review": "2026-12-11",
+      "detail": "强烈建议非必要不通行，优先选择绕行好望角。",
+      "last_review": "2026-12-12",
       "advisory_level": "高"
     },
     "cape": {
       "status": "繁忙",
-      "detail": "提前规划燃油补给计划，关注南半球夏季气旋。",
-      "last_review": "2026-12-11",
+      "detail": "提前安排燃料补给，注意南半球夏季气旋影响。",
+      "last_review": "2026-12-12",
       "advisory_level": "低"
     },
     "turkish": {
-      "status": "正常运行",
-      "detail": "备齐所有申报文件，预留更长的锚泊等待时间。",
-      "last_review": "2026-12-11",
+      "status": "受控通行",
+      "detail": "确保所有文件合规，预留充足的锚泊等待时间。",
+      "last_review": "2026-12-12",
       "advisory_level": "中"
     },
     "denmark": {
-      "status": "正常运行",
-      "detail": "实时关注航行通告（NOTAM），保持无线电守听。",
-      "last_review": "2026-12-11",
-      "advisory_level": "低"
+      "status": "正常",
+      "detail": "密切关注航行通告（NOTAM），避开演习海域。",
+      "last_review": "2026-12-12",
+      "advisory_level": "中"
     },
     "gibraltar": {
-      "status": "正常运行",
-      "detail": "注意狭窄水道内的避碰操作，关注天气预警。",
-      "last_review": "2026-12-11",
+      "status": "畅通",
+      "detail": "常规航行，注意进出地中海的密集流向。",
+      "last_review": "2026-12-12",
       "advisory_level": "低"
     },
     "lombok": {
-      "status": "正常运行",
-      "detail": "适合超大型原油运输船（VLCC）通行，注意流速。",
-      "last_review": "2026-12-11",
+      "status": "正常",
+      "detail": "注意深水航道流速变化，保持与当地交管联系。",
+      "last_review": "2026-12-12",
       "advisory_level": "低"
     }
   },
   "data_quality": {
     "overall_freshness": "high",
-    "last_major_update": "2026-12-11",
-    "traffic_update_date": "2026-12-11",
+    "last_major_update": "2026-12-12",
+    "traffic_update_date": "2026-12-12",
     "data_quality": {
       "hormuz": {
         "quality": "high",
@@ -812,10 +812,10 @@
       "订阅 Suez Canal Authority 官方每日公报"
     ],
     "note": "天气为 Open-Meteo 实时抓取；地缘政治、通航量、安全事件为人工核实快照，快照日期见 data_date，不会随抓取自动更新。",
-    "llm_status": "ok (2026-12-11 Gemini 分析)"
+    "llm_status": "ok (2026-12-12 Gemini 分析)"
   },
-  "last_updated": "2026-12-11T01:59:26.601840+08:00",
-  "next_update": "2026-12-12T01:59:26.601840+08:00",
+  "last_updated": "2026-12-12T03:22:27.206189+08:00",
+  "next_update": "2026-12-13T03:22:27.206189+08:00",
   "data_sources": {
     "weather": "Open-Meteo API v2 (https://open-meteo.com) - 真实实时海象",
     "traffic": "Kpler + IMF PortWatch + MDS Transmodal + ACP 公告（2026-09 核实）",
